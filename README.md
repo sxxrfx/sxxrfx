@@ -1,7 +1,7 @@
 # Hi, I'm Sagar
 
 <!-- TODO(Sagar): add a line about yourself, e.g. what you do, where you're based, or what you're open to. -->
-I build tools that run locally and respect the people who use them: an accessible text-to-speech reader for macOS, a self-contained TLA+ course, and an offline ebook reader. Most of what I write is Rust, with TypeScript, Swift and Go along the way.
+I build tools that run locally and respect the people who use them: an accessible text-to-speech reader for macOS, a self-contained TLA+ course, an offline ebook reader, and a menu bar app for saved text. Most of what I write is Rust, with TypeScript, Swift and Go along the way.
 
 ## Recent work
 
@@ -23,6 +23,11 @@ An offline, visual course following Lamport's TLA+ video lectures and going beyo
 
 One command that updates the agent skills and plugins for every coding agent on your machine (Claude Code, Codex, Gemini CLI, OpenCode, Cursor and others), and can run itself every day.<br>
 <sub>Node.js · macOS launchd</sub>
+
+### [Tuck](https://github.com/sxxrfx/tuck)
+
+A macOS menu bar app that holds up to 20 pieces of text, such as prompts and links. Click one to copy it. Entries stay on your Mac, and it makes no network connections.<br>
+<sub>Swift · AppKit · macOS 26+</sub> · [Download v1.0](https://github.com/sxxrfx/tuck/releases/latest)
 
 ### BookWyrm <sub>in progress</sub>
 
