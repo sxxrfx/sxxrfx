@@ -1,9 +1,16 @@
 # Hi, I'm Sagar
 
 <!-- TODO(Sagar): add a line about yourself, e.g. what you do, where you're based, or what you're open to. -->
-I build tools that run locally and respect the people who use them: an accessible text-to-speech reader for macOS, a self-contained TLA+ course, an offline ebook reader, and a menu bar app for saved text. Most of what I write is Rust, with TypeScript, Swift and Go along the way.
+I build tools that run locally and respect the people who use them: a study planner for pure maths, an accessible text-to-speech reader for macOS, a self-contained TLA+ course, an offline ebook reader, and a menu bar app for saved text. Most of what I write is Rust, with TypeScript, Swift and Go along the way.
 
 ## Recent work
+
+### [Maths](https://github.com/sxxrfx/maths)
+
+<a href="https://sxxrfx.github.io/maths/"><img src="assets/maths.webp" alt="Maths: pure maths, in your menu bar. Open the ring, study the block, tick it off. 42 courses and 407 books, 10 departments, driven by a CLI, free and open source. Shown with the menu bar ring at 1 of 3 blocks done and the app's Today page."></a>
+
+A macOS menu bar app that plans self-taught pure maths from first proofs to the graduate core, with the books ten top departments assign and a CLI your AI tutor can drive.<br>
+<sub>Swift · SwiftUI · Rust · SQLite · macOS 14+</sub> · [Website](https://sxxrfx.github.io/maths/)
 
 ### [InfoTransfer](https://github.com/sxxrfx/infotransfer)
 
