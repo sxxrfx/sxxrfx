@@ -36,6 +36,11 @@ One command that updates the agent skills and plugins for every coding agent on 
 A macOS menu bar app that holds up to 20 pieces of text, such as prompts and links. Click one to copy it. Entries stay on your Mac, and it makes no network connections.<br>
 <sub>Swift · AppKit · macOS 26+</sub> · [Download v1.0](https://github.com/sxxrfx/tuck/releases/latest)
 
+### [Silksong save editor](https://github.com/sxxrfx/silksong-save-editor)
+
+Edit *Hollow Knight: Silksong* saves in a page laid out like the game's inventory, with the game's icons. It runs in your browser and nothing is uploaded; a small local server can also edit your save slots in place, backing each one up first.<br>
+<sub>JavaScript · Python</sub> · [Open the editor](https://sxxrfx.github.io/silksong-save-editor/)
+
 ### BookWyrm <sub>in progress</sub>
 
 <img src="assets/bookwyrm.webp" alt="BookWyrm: a calm place to read. Highlights and notes, read aloud, themes and fonts, EPUB import. Shown on three phones: the home screen, the reader, and a book page in dark mode.">
